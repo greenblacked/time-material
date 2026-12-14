@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Security
+
+- `cross-spawn` 7.1.2, `minimatch` 11.0.11 and `ws` 8.23.1 are pinned through npm overrides for GHSA-ghv9-86vm-4v8m, GHSA-c859-jr93-m5j4 and GHSA-37g9-w4hg-h9qr.
+
 ## [0.2.3]
 
 ### Changed
